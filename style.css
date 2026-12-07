@@ -77,7 +77,7 @@ nav a:hover, .brand:hover { text-decoration: underline; }
 .availability { margin-bottom: .85rem; font-size: .875rem; font-weight: 750; letter-spacing: .045em; }
 .orbit .availability { color: var(--lime); }
 h1, h2 { line-height: 1.03; letter-spacing: -.052em; }
-h1 { font-size: clamp(3.15rem, 6.3vw, 6rem); text-wrap: balance; }
+h1 { font-size: clamp(2.45rem, 5.1vw, 4.6rem); text-wrap: balance; }
 h2 { font-size: clamp(2.1rem, 4vw, 3.65rem); }
 .description { margin-top: 1.15rem; max-width: 42ch; font-size: 1.125rem; line-height: 1.52; }
 .platforms, .access-note { color: var(--light-muted); font-size: .875rem; line-height: 1.5; }
